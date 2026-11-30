@@ -1,0 +1,1 @@
+{"id": "e1", "name": "Ep", "duration_ms": 10, "release_date": "2020-01-01", "show": {"id": "s1", "name": "Show", "publisher": "P", "images": [{"url": "https://i.scdn.co/image/a", "width": 64, "height": 64}], "description": "d"}, "images": [{"url": "https://i.scdn.co/image/a", "width": 64, "height": 64}]}
